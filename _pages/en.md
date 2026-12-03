@@ -48,6 +48,7 @@ Outside of research, I love travelling, exploring new places, and experiencing d
 
 <span class='anchor' id='-Publications'></span>
 # Publications
+- **Yixia Zhang**, Girish A. Koushik, Xilu Wang, Wenwu Wang. "TextSphere: Efficient Text-to-Image Generation via Shared Hyperspherical Alignment and Uniformity." arXiv preprint arXiv:2611.23155 (2026).
 - **Yixia Zhang**, Ferrante Neri, Xilu Wang, Pengcheng Jiang. Evolutionary Channel Pruning for Style-Based Generative Adversarial Networks[J]. International Journal of Neural Systems, 2025: 2550070. [DOI: 10.1142/S0129065725500704](https://doi.org/10.1142/S0129065725500704)
 - **Yixia Zhang**, Yu Xue, Ferrante Neri, "Multi-Optimiser Training for GANs based on Evolutionary Computation,". 2024 IEEE Congress on Evolutionary Computation (CEC), Yokohama, Japan, 2024, pp. 1-8. [DOI: 10.1109/CEC60901.2024.10612002](https://doi.org/10.1109/CEC60901.2024.10612002)
 - Yu Xue, **Yixia Zhang**, Ferrante Neri, "A Method based on Evolutionary Algorithms and Channel Attention Mechanism to Enhance Cycle Generative Adversarial Network Performance for Image Translation[J],". International Journal of Neural Systems, 2023, 33(05): 2350026. [DOI: 10.1142/S0129065723500260](https://doi.org/10.1142/S0129065723500260) 
